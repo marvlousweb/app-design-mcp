@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "marvlous": {
+      "type": "http",
+      "url": "https://api.marvlous.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MARVLOUS_KEY}"
+      }
+    }
+  }
+}

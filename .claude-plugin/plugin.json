@@ -1,0 +1,22 @@
+{
+  "name": "marvlous",
+  "version": "1.0.0",
+  "description": "Real iPhone app screens for Claude: search onboarding, paywalls and other screens of top apps before you design yours. Free with a Marvlous account; set MARVLOUS_KEY.",
+  "author": {
+    "name": "Marvlous",
+    "email": "hello@marvlous.com",
+    "url": "https://www.marvlous.com"
+  },
+  "homepage": "https://www.marvlous.com/mcp",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ios",
+    "paywall",
+    "onboarding",
+    "ui",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://www.marvlous.com/privacy",
+  "repository": "https://github.com/marvlousweb/app-design-mcp"
+}

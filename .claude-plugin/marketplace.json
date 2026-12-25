@@ -1,0 +1,8 @@
+{
+  "name": "marvlous",
+  "owner": { "name": "Marvlous", "email": "hello@marvlous.com" },
+  "metadata": { "description": "Real iPhone app screens for AI assistants" },
+  "plugins": [
+    { "name": "marvlous", "source": "./", "description": "Search real onboarding, paywall and other app screens before you design yours" }
+  ]
+}

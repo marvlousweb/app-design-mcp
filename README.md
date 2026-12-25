@@ -1,8 +1,8 @@
 # Marvlous: real app screens for your AI assistant
 
-A free MCP server. Your AI assistant can look at **real iPhone screens of top apps** (onboarding, paywalls, home, settings, login) before it designs yours.
+A free MCP server. Your AI assistant can look at **real app and website screens** (onboarding, paywalls, home, settings, login) before it designs yours.
 
-- **59 apps, more than 4,000 screens**, captured on a real iPhone, each with a note
+- **More than 4,000 screens** from 59 iPhone apps, plus websites such as Stripe, each with a note
 - **Your assistant sees the images**, not only text
 - **Free** with a Marvlous account: 300 searches a day
 - **Read-only**

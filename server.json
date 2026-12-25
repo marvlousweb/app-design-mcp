@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.marvlousweb/app-design-mcp",
-  "title": "Marvlous: real app screens",
-  "description": "Search real iPhone app screens: onboarding, paywalls and flows of top apps. Free with an account.",
+  "title": "Marvlous: real app and website screens",
+  "description": "Search real app and website screens: onboarding, paywalls and flows. Free with an account.",
   "version": "1.0.0",
   "websiteUrl": "https://www.marvlous.com/mcp",
   "remotes": [
